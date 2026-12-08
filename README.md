@@ -16,4 +16,4 @@
 - `draft/arcs/` — 单板块细纲
 - `draft/chapters/` — 精修正文（持续更新中）
 - `research/` — 八大阶段原著实证考据档案
-- `source/` — 原著目录总表与八阶段索引（完整单章原著文本 `source/chapters/` 已由 `.gitignore` 排除，仅留本地参照）
+- `source/` — 原著 1,311 章完整单章母本（`chapters/`）、目录总表与八阶段索引（换设备或新 Agent 克隆即可完整接续工作）
