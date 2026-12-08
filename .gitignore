@@ -1,0 +1,3 @@
+.DS_Store
+# 原著单章纯文本由 EPUB 切分生成且绝对只读，避免海量静态文件拖慢 git diff
+source/chapters/
